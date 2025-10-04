@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ToDo – App</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="app">
+<header class="header">
+<h1>ToDo — App</h1>
+</header>
+
+
+<form id="todo-form" class="add">
+<input id="todo-input" type="text" placeholder="Wpisz zadanie..." aria-label="Nowe zadanie" />
+<button type="submit">Dodaj</button>
+</form>
+
+
+<section class="toolbar">
+<div class="filters">
+<button class="filter is-active" data-filter="all">Wszystkie</button>
+<button class="filter" data-filter="active">Aktywne</button>
+<button class="filter" data-filter="done">Ukończone</button>
+</div>
+<button id="clear-done" class="ghost">Wyczyść ukończone</button>
+</section>
+
+
+<ul id="todo-list" class="list" aria-live="polite"></ul>
+
+
+<footer class="footer">
+<span id="counter">0 zadań • 0 ukończone</span>
+</footer>
+</main>
+
+
+<template id="item-template">
+<li class="item">
+<label class="row">
+<input type="checkbox" class="toggle" />
+<span class="text"></span>
+</label>
+<button class="delete" aria-label="Usuń">✕</button>
+</li>
+</template>
+
+
+<script src="app.js"></script>
+</body>
+</html>
